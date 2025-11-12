@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/c32ca8ceae.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+       <div class="container">
+             <nav>
+                <!-- <img src="images/logo.jpeg" class="logo"> -->
+                <ul id="sidemenu">
+                  <li><a href="#header">Home</a></li>
+                  <li><a href="#about">About</a></li>
+                  <li><a href="#services">Services</a></li>
+                  <li><a href="#portfolio">Portfolio</a></li>
+                  <li><a href="#contact">Contact</a></li>
+                  <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+             </nav>
+             <div class="header-text">
+                <p>MERNstack developer</p>
+                <h1>Hi,I'm <span>Priyadharshini </span> <br>from India</h1>
+             </div>
+       </div>
+    </div>
+<!-- <---------------------------------about---------------------------------------> 
+<div id="about">
+    <div class="container">
+    <div class="row">
+        <div class="about-col-1">
+        <img src="images/phonebackgorund.jpeg">
+        </div>
+        <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+            <p>Hi, I'm Priyadharshini, a passionate MERN stack developer and an Electronics and Communication Engineering (ECE) student with a strong love for coding and problem-solving. I specialize in building dynamic and responsive web applications using MongoDB, Express.js, React, and Node.js.
+
+                Currently, I'm working on exciting projects, including an eCommerce website and a sales campaign form, where I focus on creating seamless user experiences and efficient backend solutions. I enjoy tackling challenges, learning new technologies, and optimizing web applications for performance and scalability.
+                
+                With a keen interest in full-stack development, I aim to craft user-friendly, scalable, and innovative solutions. Whether it's designing a sleek frontend with Vite and React or managing databases in MongoDB Atlas, I strive to build applications that make an impact.
+                
+                Let's connect and create something amazing together! 🚀
+            </p>  
+
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">skills</p>
+                    <p class=" tab-links" onclick="opentab('experience')"> experience</p>
+                    <p class="tab-links" onclick="opentab('education')"> education</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>UI</span><br>Works on designing and implementing visually appealing and interactive web pages. </li> 
+                        <li><span>web Development</span><br>Develops interactive websites</li>
+                        <li><span>Database Engineer </span><br> Designs and maintains database MongoDB</li>
+                        <li><span>MERN Stack Developer</span><br>Works with MongoDB, Express, React.js, Node.js, handling full-stack development. </li>
+                    </ul>
+                </div>
+
+
+                <div class="tab-contents" id="experience">
+                    <ul>
+                        <li><span>2024 - 2025</span><br>MERNstack training at Elysium Academy </li>  
+                    </ul>
+                </div>
+
+
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2020-2024</span><br>BE(ECE) from Syed Ammal Engineering College. </li> 
+                        <li><span>2019 - 2020</span><br>12th grade from Syed Ammal Higher Secondary School</li>
+                    </ul>   
+                </div>    
+        </div>
+    </div>
+</div>
+</div>
+<!-- ---------------------------services---------------------------------- -->
+<div id="services">
+<div class="container">
+  
+    <h1 class="sub-title">My Services</h1>
+     <div class="services-list">
+        <div>
+            <i class="fa-solid fa-code"></i>
+            <h2>Web development</h2>
+            <p>Builds dynamic and static websites, handling both frontend and basic backend tasks.
+                 May use WordPress, but in MERN stack,
+                 primarily works with React, Express, and MongoDB.</p>
+            <a href="#">Learn more</a>           
+        </div>
+        <div>
+            <i class="fa-solid fa-crop-simple"></i>
+            <h2>UI</h2>
+            <p>Works on designing and implementing visually appealing and interactive web pages. 
+                Collaborates with designers to bring UI/UX mockups to life.</p>
+            <a href="#">Learn more</a>           
+        </div>
+        <div>
+            <i class="fa-solid fa-database"></i>
+            <h2>MERNstack developer</h2>
+            <p>Handles both frontend (React.js) and backend (Node.js, Express, MongoDB) development.
+                Manages the entire development lifecycle, from designing UI to deploying APIs.</p>
+            <a href="#">Learn more</a>           
+        </div>
+     </div>
+</div>
+</div>
+
+<!-- ----------------------portfolio------------------ -->
+<div id="portfolio">
+    <div class="container">
+        <div class="sub-title">My Work</div>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/ecommerce.jpeg" alt="eCommerce">
+                <div class="layer">
+                    <h3>Ecommerce website</h3>
+                    <p>This **MERN stack eCommerce website** provides a seamless online shopping experience with features like **user authentication,
+                         product management, shopping cart, and secure payments** using Stripe or PayPal. Built with **React, Node.js, Express, and MongoDB**,
+                         it ensures **high performance, scalability, and a responsive UI** for both users and admins. 🚀</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/webdevelopment.jpeg" alt="web" >
+                 <div class="layer">
+                    <h3>music app</h3>
+                    <p>the app connects you to the talented people around the world.Download it.</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                 </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See more</a>
+    </div>
+</div>
+<!------------------contact----------------- -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i>priyasitharthan15@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i>6369578428</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-twitter-square"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="images/Priyadharshini-S-FlowCV-Resume-20250305 (1).pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name ">
+                    <input type="email" name="email" placeholder="Your email">
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Copyright by Priyadharshini.made with <i class="fa-solid fa-heart"></i></p>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+    var tablinks = document.getElementsByClassName('tab-links');
+    var tabcontents = document.getElementsByClassName('tab-contents');
+    // var tablinks = document.getElementsByClassName('tab-links');
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove('active-link');     
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove('active-tab');     
+        }
+         event.currentTarget.classList.add('active-link');
+         document.getElementById(tabname).classList.add('active-tab');
+
+    }
+</script>
+
+
+<script>
+    var sidemenu = document.getElementById("sidemenu");
+
+    function openmenu() {
+        sidemenu.style.right = "0";  
+    }
+
+    function closemenu() {
+        sidemenu.style.right = "-200px";  
+    }
+</script>
+
+
+</body>
+</html>
